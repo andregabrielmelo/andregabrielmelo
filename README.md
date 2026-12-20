@@ -51,6 +51,15 @@ Extracted from the templates and Cartly, with automated CI and versioning.
 
 **Familiar:** Redis, Laravel, NestJS, React / Next.js, Python, xUnit, PHPUnit, Jest, Linux
 
+## Stats
+
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="175" align="center" alt="André's GitHub stats" src="https://github-readme-stats-8q8m.vercel.app/api?username=andregabrielmelo&show_icons=true&theme=dark" />
+</a>
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="175" align="center" alt="André's most used languages" src="https://github-readme-stats-8q8m.vercel.app/api/top-langs/?username=andregabrielmelo&theme=dark&layout=compact" />
+</a>
+
 ## Off the clock
 
 Age of Empires II, Factorio, and reading.
