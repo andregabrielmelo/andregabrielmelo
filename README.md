@@ -1,39 +1,56 @@
-# Hello, I am André Melo 👋
+# André Melo
 
-**`Computer science student, looking for opportunities!`**
+**Full-stack developer · .NET, Angular, TypeScript · Itajaí, Brazil**
 
-<div>
-<details>
-  <summary>More about me</summary>
-  
-- 🔭 I’m currently working on improving my Web Development skills
-- 🌱 I’m learning react and typescript
-- 💬 In my free time, i generally play games like Factorio and Age Of Empires II. I also like to read mangas, manhwas, novels and books
+Open to full-stack .NET / Angular roles, remote or in Itajaí / SC.
 
-</details>
-  
-</p>
+[Portfolio](https://andremelo.me/en) · [LinkedIn](https://www.linkedin.com/in/andre-de-melo/) · [Contact](https://andremelo.me/en#contact)
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andre-gabriel-melo)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andregabrielmelo@gmail.com)
+I build back ends and the Angular front ends on top of them, and I care about making them fast and keeping them easy to change.
 
-### 🛠 Languages and tools
+- **Cut API response times by up to 10×** at Seons by tuning Yii2 queries and models: indexes, no more N+1 queries, loading only the relations needed, and caching.
+- **Built an AI workflow (GPT-4o-mini) that automates quotation requests received by email** at Skychart, with C#, MailKit and SQL Server, processing each customer in parallel.
+- **Published seven .NET packages on NuGet**, with about 2,800 downloads in total.
 
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,typescript,javascript,html,css,flask,python,mysql,postgres,sqlite"/>
-</div>
-<details>
-  <summary>Less used language and tools</summary>
-  <br>
-  <img src="https://skillicons.dev/icons?i=r,c,cpp,java" />
-</details>
+## Featured work
 
+### [Cartly](https://github.com/andregabrielmelo/cartly)
 
-### 📊 Stats
+Shared shopping lists: items with a quantity, unit and price, the list's total and what's already in the cart, and invitations to edit the same list together. Clean Architecture .NET API (FastEndpoints, EF Core, PostgreSQL), Angular front end, run by .NET Aspire and deployed with Docker. It has exact money handling, optimistic concurrency with ETags and six test suites.
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=175 align="center" src="https://github-readme-stats-8q8m.vercel.app/api?username=andregabrielmelo&show_icons=true&theme=dark" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=175 align="center" src="https://github-readme-stats-8q8m.vercel.app/api/top-langs/?username=andregabrielmelo&theme=dark&layout=compact" />
-</a>
+[Live app](https://cartly.andremelo.me) · [API reference](https://cartly.andremelo.me/api/scalar/v1) · [48 architecture decision records](https://github.com/andregabrielmelo/cartly/tree/main/docs/content/architecture-decisions)
+
+### .NET + Angular + Aspire templates
+
+GitHub templates for starting full-stack projects with the groundwork already wired end to end.
+
+- [**dotnet-angular-aspire-template-simple**](https://github.com/andregabrielmelo/dotnet-angular-aspire-template-simple) ([docs](https://andregabrielmelo.github.io/dotnet-angular-aspire-template-simple/)): ASP.NET Core Identity sign-in, accounts, permissions, rate limiting, Redis caching, email, tests and CI.
+- [**dotnet-angular-aspire-template**](https://github.com/andregabrielmelo/dotnet-angular-aspire-template): the full version, which adds Keycloak with a backend for frontend, background jobs, a transactional outbox, auditing and file storage.
+
+### [.NET libraries on NuGet](https://www.nuget.org/profiles/redakas)
+
+Extracted from the templates and Cartly, with automated CI and versioning.
+
+| Package | What it does |
+| --- | --- |
+| [Redakas.SharedKernel](https://github.com/andregabrielmelo/Redakas.SharedKernel) | Entities, aggregate roots, value objects, domain exceptions and events |
+| [Redakas.Results](https://github.com/andregabrielmelo/Redakas.Results) | `Result` and `Result<T>` as C# unions, with no dependencies |
+| [Redakas.ValueObjects](https://github.com/andregabrielmelo/Redakas.ValueObjects) | `Money`, `Quantity` and `ExchangeRate`, exact to each currency's minor units |
+| [Redakas.Enumerations](https://github.com/andregabrielmelo/Redakas.Enumerations) | Currencies (ISO 4217) and measurement units as smart enums |
+| [Redakas.EntityFrameworkCore](https://github.com/andregabrielmelo/Redakas.EntityFrameworkCore) | EF Core interceptors for timestamps, versions and domain events |
+| [Redakas.Mediator](https://github.com/andregabrielmelo/Redakas.Mediator) | Logging and HybridCache caching behaviors for Mediator |
+| [Redakas.Graphs](https://github.com/andregabrielmelo/Graphs) | Graphs and path-finding algorithms |
+
+### TypeScript tooling
+
+[@redakas/eslint-config](https://github.com/andregabrielmelo/redakas-eslint-config), [@redakas/tsconfig](https://github.com/andregabrielmelo/redakas-tsconfig) and [@redakas/prettier-config](https://github.com/andregabrielmelo/redakas-prettier-config) on npm: strict, type-aware ESLint, strict TypeScript and Prettier for TypeScript and Angular projects. Every repository's CI runs on the reusable GitHub Actions in [workflows](https://github.com/andregabrielmelo/workflows).
+
+## Stack
+
+**Primary:** C# / .NET (FastEndpoints, EF Core, .NET Aspire), Angular, TypeScript, PHP / Yii2, PostgreSQL, MariaDB, SQL Server, Docker, GitHub Actions
+
+**Familiar:** Redis, Laravel, NestJS, React / Next.js, Python, xUnit, PHPUnit, Jest, Linux
+
+## Off the clock
+
+Age of Empires II, Factorio, and reading.
