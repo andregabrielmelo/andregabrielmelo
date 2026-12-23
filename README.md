@@ -9,8 +9,8 @@ Open to full-stack .NET / Angular roles, remote or in Itajaí / SC.
 I build back ends and the Angular front ends on top of them, and I care about making them fast and keeping them easy to change.
 
 - **Cut API response times by up to 10×** at Seons by tuning Yii2 queries and models: indexes, no more N+1 queries, loading only the relations needed, and caching.
-- **Built an AI workflow (GPT-4o-mini) that automates quotation requests received by email** at Skychart, with C#, MailKit and SQL Server, processing each customer in parallel.
-- **Published seven .NET packages on NuGet**, with about 2,800 downloads in total.
+- **Built an AI workflow (GPT-4o-mini) that automates quotation requests received by email** at Skychart, with C#, MailKit and SQL Server.
+- **Published seven .NET packages on NuGet**, with nearly 3,000 downloads in total.
 
 ## Featured work
 
@@ -39,7 +39,7 @@ Extracted from the templates and Cartly, with automated CI and versioning.
 | [Redakas.Enumerations](https://github.com/andregabrielmelo/Redakas.Enumerations) | Currencies (ISO 4217) and measurement units as smart enums |
 | [Redakas.EntityFrameworkCore](https://github.com/andregabrielmelo/Redakas.EntityFrameworkCore) | EF Core interceptors for timestamps, versions and domain events |
 | [Redakas.Mediator](https://github.com/andregabrielmelo/Redakas.Mediator) | Logging and HybridCache caching behaviors for Mediator |
-| [Redakas.Graphs](https://github.com/andregabrielmelo/Graphs) | Graphs and path-finding algorithms |
+| [Redakas.Graphs](https://github.com/andregabrielmelo/Graphs) | Graphs, search and coloring algorithms, built with [JordanLippert](https://github.com/JordanLippert) |
 
 ### TypeScript tooling
 
